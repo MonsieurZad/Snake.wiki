@@ -12,7 +12,8 @@ Here you can find corrections for the book
 if (state == STATE.GAME_OVER) {
 	layout.setText(bitmapFont, GAME_OVER_TEXT);
 	bitmapFont.draw(batch, GAME_OVER_TEXT, Gdx.graphics.getWidth() / 2 - layout.width / 2, Gdx.graphics.getHeight() / 2 - layout.height / 2);
-}```
+}
+```
 
 instead of:
 
