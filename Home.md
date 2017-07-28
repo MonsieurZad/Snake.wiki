@@ -1,8 +1,8 @@
-### Welcome to the Snake wiki!
+# Welcome to the Snake wiki!
 
 Here you can find corrections for the book 
 
-## Chapter 3 - Making That Snake Slick
+### Chapter 3 - Making That Snake Slick
 
 **page 47 :** wrong screenshot for the message "This Snake Game is AWESOME!"
 
